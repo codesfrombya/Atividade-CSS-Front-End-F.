@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atv Front End F.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header" id:"menu">
+    <div class="brand">Minha Página</div>
+    <nav class="nav">
+      <a href="#inicio" class="nav__link">Início</a>
+      <a href="#sobre" class="nav__link">Sobre</a>
+      <a href="#servicos" class="nav__link">Serviços</a>
+      <a href="#contato" class="nav__link">Contato</a>
+    </nav>
+  </header>
+
+  
+
+
+  
+  <div class="content" id="card_1">
+    <main class="main">
+      <section class="hero card">
+        <h1 class="hero__tit">Bem-vindo(a)!</h1>
+        <p class="hero__sub">Esta é uma atividade de <strong>CSS avançado</strong> com layout moderno.</p>
+        <button class="btn">Começar</button>
+      </section>
+
+      <section class="card" id="sobre">
+        <h2>Sobre</h2>
+        <p>
+          Nesta página você praticará seletores avançados, pseudo-classes, pseudo-elementos,
+          transições, box model, <em>positioning</em> e layout com <strong>Flexbox</strong> e <strong>CSS Grid</strong>.
+        </p>
+        <ul class="checklist">
+          <li>Seletores combinados e de atributo</li>
+          <li>Pseudo-classes ":hover, :focus, :first-child"</li>
+          <li>Pseudo-elementos ":before, :after"</li>
+          <li>Transições e efeitos</li>
+          <li>Responsividade com @media</li>
+        </ul>
+      </section>
+
+      <section class="services card" id="servicos">
+        <h2>Serviços</h2>
+        <div class="services__grid">
+          <article class="service">
+            <h3>Layout Responsivo</h3>
+            <p>Monte páginas que se adaptam a qualquer tela.</p>
+            <a class="btn btn--ghost" href="#contato">Saiba mais</a>
+          </article>
+          <article class="service">
+            <h3>Componentes Reutilizáveis</h3>
+            <p>Crie cartões, botões e barras de navegação escaláveis.</p>
+            <a class="btn btn--ghost" href="#contato">Saiba mais</a>
+          </article>
+          <article class="service">
+            <h3>Acessibilidade</h3>
+            <p>Aprenda boas práticas para tornar sua UI inclusiva.</p>
+            <a class="btn btn--ghost" href="#contato">Saiba mais</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="aside">
+      <div class="card sticky-note">
+        <h4>Dica Rápida</h4>
+        <p>Use box-sizing: border-box para facilitar o cálculo de larguras.</p>
+        <a class="link" href="#topo">Voltar ao topo</a>
+      </div>
+
+      <div class="card">
+        <h4>Links Úteis</h4>
+        <ul class="links">
+          <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" rel="noreferrer">MDN CSS</a></li>
+          <li><a href="https://css-tricks.com/" target="_blank" rel="noreferrer">CSS-Tricks</a></li>
+          <li><a href="https://web.dev/learn/css/" target="_blank" rel="noreferrer">web.dev CSS</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer" id="contato">
+    <p>© 2025 - 4MA • thamyresbmedeiros@gmail.com
+  </footer>
+
+</body>
+</html>
